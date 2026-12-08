@@ -38,21 +38,21 @@
 		<meta property="file-as" refines="#fulltitle">Our Nig; or, Sketches from the Life of a Free Black, in a Two-Story White House, North. Showing That Slavery’s Shadows Fall Even There</meta>
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<dc:subject id="subject-1">Autobiographical fiction</dc:subject>
-		<dc:subject id="subject-2">New England--Fiction</dc:subject>
-		<dc:subject id="subject-3">African American women--Fiction</dc:subject>
-		<dc:subject id="subject-4">Racism--Fiction</dc:subject>
-		<dc:subject id="subject-5">African American women household employees--Fiction</dc:subject>
-		<dc:subject id="subject-6">Free African Americans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85048066</meta>
+		<dc:subject id="subject-2">New England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh2008108378</meta>
+		<dc:subject id="subject-3">African American women--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2007100489</meta>
+		<dc:subject id="subject-4">Racism--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008110344</meta>
+		<dc:subject id="subject-5">African American women household employees--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">Unknown</meta>
+		<dc:subject id="subject-6">Free African Americans--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh2009125495</meta>
 		<meta property="schema:genre">Autobiography</meta>
